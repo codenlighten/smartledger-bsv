@@ -246,7 +246,7 @@
   },
   "dependencies": {
     "@noble/ciphers": "^2.4.0",
-    "@noble/curves": "^2.4.0",
+    "@noble/curves": "^2.5.1",
     "@noble/hashes": "^2.4.0",
     "@types/node": "^20.19.0",
     "bn.js": "=4.12.5",
